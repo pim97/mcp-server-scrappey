@@ -1,6 +1,6 @@
 # Scrappey MCP Server
 
-A Model Context Protocol (MCP) server for interacting with Scrappey.com's browser-backed web automation and data-extraction capabilities. Try it out directly at [smithery.ai/server/@pim97/mcp-server-scrappey](https://smithery.ai/server/@pim97/mcp-server-scrappey).
+A Model Context Protocol (MCP) server for interacting with Scrappey.com's browser-backed web automation and data-extraction capabilities. For a hosted remote Streamable HTTP endpoint (the legacy `smithery.ai/server/@pim97/mcp-server-scrappey` listing now returns HTTP 404), see [Universal MCP for Scrappey](https://universalmcp.app/mcp/scrappey) (`https://api.universalmcp.app/mcp/scrappey`).
 
 ## Overview
 
@@ -366,7 +366,7 @@ docker run -e SCRAPPEY_API_KEY=your_key scrappey-mcp
 
 ## Resources
 
-- [Try on Smithery](https://smithery.ai/server/@pim97/mcp-server-scrappey)
+- [Hosted Remote Scrappey MCP (Universal MCP)](https://universalmcp.app/mcp/scrappey) *(replaces shut-down Smithery link)*
 - [Scrappey Documentation](https://wiki.scrappey.com/getting-started)
 - [Get Scrappey API Key](https://scrappey.com)
 
