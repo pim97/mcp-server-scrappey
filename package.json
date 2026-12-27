@@ -2,6 +2,12 @@
   "name": "scrappey-mcp",
   "version": "2.0.0",
   "description": "MCP server implementation for Scrappey - browser-backed web automation, data extraction, and challenge-page handling",
+  "license": "MIT",
+  "homepage": "https://scrappey.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pim97/mcp-server-scrappey.git"
+  },
   "main": "dist/scrappey-mcp.js",
   "type": "module",
   "bin": {

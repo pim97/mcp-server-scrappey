@@ -1,6 +1,6 @@
 # Scrappey MCP Server
 
-A Model Context Protocol (MCP) server for interacting with Scrappey.com's browser-backed web automation and data-extraction capabilities. Try it out directly at [smithery.ai/server/@pim97/mcp-server-scrappey](https://smithery.ai/server/@pim97/mcp-server-scrappey).
+A Model Context Protocol (MCP) server for interacting with Scrappey.com's browser-backed web automation and data-extraction capabilities.
 
 ## Overview
 
@@ -19,7 +19,17 @@ This server is intended for legitimate development use — application and integ
 
 ### Installation
 
+Run it straight from GitHub (Node.js 18 or newer):
+
 ```bash
+npx -y github:pim97/mcp-server-scrappey
+```
+
+Or build it from a clone:
+
+```bash
+git clone https://github.com/pim97/mcp-server-scrappey.git
+cd mcp-server-scrappey
 npm install
 npm run build
 ```
@@ -40,8 +50,8 @@ Add to your `claude_desktop_config.json`:
 {
   "mcpServers": {
     "scrappey": {
-      "command": "node",
-      "args": ["path/to/dist/scrappey-mcp.js"],
+      "command": "npx",
+      "args": ["-y", "github:pim97/mcp-server-scrappey"],
       "env": {
         "SCRAPPEY_API_KEY": "your_api_key_here"
       }
@@ -60,7 +70,7 @@ Cursor supports MCP servers through its settings. Configure it in one of these w
 3. Add a new MCP server with:
    - **Name**: `scrappey`
    - **Command**: `node`
-   - **Args**: `["C:\\Users\\pim_d\\Desktop\\scrappey.com\\mcp-smith\\mcp-server-scrappey\\dist\\scrappey-mcp.js"]`
+   - **Args**: `["/path/to/mcp-server-scrappey/dist/scrappey-mcp.js"]`
    - **Environment Variables**: Add `SCRAPPEY_API_KEY` with your API key
 
 **Option 2: Via Settings JSON**
@@ -73,7 +83,7 @@ Cursor supports MCP servers through its settings. Configure it in one of these w
   "mcp.servers": {
     "scrappey": {
       "command": "node",
-      "args": ["C:\\Users\\pim_d\\Desktop\\scrappey.com\\mcp-smith\\mcp-server-scrappey\\dist\\scrappey-mcp.js"],
+      "args": ["/path/to/mcp-server-scrappey/dist/scrappey-mcp.js"],
       "env": {
         "SCRAPPEY_API_KEY": "your_api_key_here"
       }
@@ -347,16 +357,6 @@ When accessing third-party sites, follow each site's terms of service, robots di
 
 ## Deployment
 
-### Smithery Deployment
-
-```bash
-# Build
-npm run build
-
-# Deploy via Smithery CLI
-npx @anthropic/smithery-cli deploy
-```
-
 ### Docker
 
 ```bash
@@ -366,10 +366,9 @@ docker run -e SCRAPPEY_API_KEY=your_key scrappey-mcp
 
 ## Resources
 
-- [Try on Smithery](https://smithery.ai/server/@pim97/mcp-server-scrappey)
 - [Scrappey Documentation](https://wiki.scrappey.com/getting-started)
 - [Get Scrappey API Key](https://scrappey.com)
 
 ## License
 
-MIT License
+[MIT](LICENSE)
