@@ -1,4 +1,6 @@
 # Scrappey MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pim97-mcp-server-scrappey-186142f1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pim97-mcp-server-scrappey-186142f1)
+
 
 A Model Context Protocol (MCP) server for interacting with Scrappey.com's browser-backed web automation and data-extraction capabilities.
 
